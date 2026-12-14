@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 540 224" fill="none">
+  <defs>
+    <pattern id="grid" width="92" height="48" patternUnits="userSpaceOnUse" x="10" y="2">
+      <path d="M0 0 92 48M92 0 0 48" stroke="#83efc7" stroke-opacity=".17" stroke-width=".8"/>
+    </pattern>
+    <linearGradient id="fade"><stop/><stop offset=".35" stop-color="white"/></linearGradient>
+    <mask id="mask"><rect width="100%" height="100%" fill="url(#fade)"/></mask>
+    <linearGradient id="side">
+      <stop stop-color="#728988"/><stop offset=".07" stop-color="#9db0b0"/>
+      <stop offset=".42" stop-color="#c0cfce"/><stop offset=".5" stop-color="#e3f1ee"/>
+      <stop offset=".58" stop-color="#7c918e"/><stop offset=".94" stop-color="#657d79"/><stop offset="1" stop-color="#91aaa4"/>
+    </linearGradient>
+    <linearGradient id="lid" x2=".82" y2="1">
+      <stop stop-color="#a6bcbb"/><stop offset=".53" stop-color="#eef7f5"/><stop offset=".95" stop-color="#b4c5c3"/>
+    </linearGradient>
+    <linearGradient id="tile" x2="0.5" y2="1">
+      <stop stop-color="#367765"/><stop offset="1" stop-color="#123e35"/>
+    </linearGradient>
+    <radialGradient id="light"><stop stop-color="#83ffbd" stop-opacity=".55"/><stop offset="1" stop-color="#46ffbb" stop-opacity="0"/></radialGradient>
+    <filter id="blur" x="-80%" y="-200%" width="260%" height="500%"><feGaussianBlur stdDeviation="4"/></filter>
+    <path id="wires" d="M266 115 115 36 46 72M264 124 152 182 60 134 -10 170M286 106 429 32 548 94M280 120 414 190 554 117M105 225 180 186M446 224 514 189"/>
+    <g id="chip">
+      <rect x="-22" y="-20" width="44" height="44" rx="11" fill="#08251d" stroke="#548071"/>
+      <rect x="-22" y="-23" width="44" height="44" rx="11" fill="url(#tile)" stroke="#85c6ad" stroke-opacity=".8"/>
+    </g>
+    <g id="dot">
+      <circle r="7" filter="url(#blur)" fill="#3eff9c" opacity=".55"/>
+      <circle r="3" fill="#b2ffcd"/>
+    </g>
+  </defs>
+  <g mask="url(#mask)">
+    <rect width="100%" height="100%" fill="url(#grid)"/>
+    <ellipse cx="280" cy="128" rx="212" ry="122" fill="url(#light)" opacity=".36"/>
+    <use xlink:href="#wires" stroke="#41ffae" opacity=".48" filter="url(#blur)" stroke-width="3"/>
+    <use xlink:href="#wires" stroke="#71ecae" stroke-width="1.3" stroke-linejoin="round"/>
+    <use xlink:href="#dot" x="60" y="134"/><use xlink:href="#dot" x="152" y="182"/>
+    <use xlink:href="#dot" x="414" y="190"/><use xlink:href="#dot" x="498" y="146"/>
+    <use xlink:href="#dot" x="384" y="55"/><use xlink:href="#dot" x="115" y="36"/>
+  </g>
+  <g transform="translate(138 48)" stroke="#adffd6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <use xlink:href="#chip" stroke-width="1"/>
+    <path d="m-7-7-6 6 6 6m14-12 6 6-6 6M3-11-3 9"/>
+  </g>
+  <g transform="translate(445 48)" stroke="#adffd6" stroke-width="2" stroke-linejoin="round">
+    <use xlink:href="#chip" stroke-width="1"/>
+    <path d="M-12-7q0-3 3-3h6l4 4h8q3 0 3 3v9q0 3-3 3H-9q-3 0-3-3Z"/>
+    <path d="M-12-3h24"/>
+  </g>
+  <g transform="translate(427 164)" stroke="#adffd6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <use xlink:href="#chip" stroke-width="1"/>
+    <path d="M-6 7a6 6 0 0 1-1-12 8 8 0 0 1 15 2 5 5 0 0 1 0 10Z"/>
+  </g>
+  <g transform="translate(279 90)">
+    <ellipse cy="52" rx="142" ry="70" fill="url(#light)"/>
+    <path d="m0-2 103 54L0 106-103 52Z" fill="#001712" filter="url(#blur)"/>
+    <path d="m-83 40 166 0v9q0 6-10 11L16 90q-16 8-32 0l-57-30q-10-5-10-11Z" fill="#091916" stroke="#49b687"/>
+    <path d="M-102 0h204v33q0 7-13 14L21 82q-21 11-42 0l-68-35q-13-7-13-14Z" fill="url(#side)" stroke="#263d39"/>
+    <path d="M-89-13-21-48Q0-59 21-48l68 35Q115 0 89 13L21 48Q0 59-21 48l-68-35Q-115 0-89-13Z" fill="url(#lid)" stroke="#edfdfb" stroke-width="1.25"/>
+    <g fill="#617774"><path d="m0-13 21 11L0 9-21-2Z"/><path d="M-21 3 0 14 21 3v3L0 17-21 6Z"/></g>
+    <g transform="translate(-81 34) skewY(27)" fill="#13221f">
+      <rect x="1" width="12" height="4" rx="2"/><rect x="19" width="12" height="4" rx="2"/>
+      <circle cx="52" cy="2" r="3"/>
+      <circle cx="64" cy="2" r="5" fill="#00ff88" filter="url(#blur)"/>
+      <circle cx="64" cy="2" r="1.8" fill="#eafff3"/>
+    </g>
+  </g>
+</svg>
